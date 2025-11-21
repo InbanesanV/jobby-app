@@ -1,0 +1,32 @@
+.home-container {
+  background-image: url(https://assets.ccbp.in/frontend/react-js/home-lg-bg.png);
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+  color: #ffffff;
+  font-family: Roboto;
+  margin: 0px;
+}
+.home-content {
+  padding: 30px;
+}
+.home-heading {
+  font-size: 58px;
+}
+.home-para {
+  width: 600px;
+  font-size: 28px;
+}
+.find-button {
+   font-family: 'Roboto';
+  font-weight: 600;
+  font-size: 12px;
+  padding: 8px 16px;
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  border-radius: 4px;
+  margin-left: 0px;
+  cursor: pointer;
+  outline: none;
+}
